@@ -1,0 +1,6 @@
+{
+  "name": "Neon Bomb Survival",
+  "description": "Fast-paced 2D cyberpunk arcade survival game. Dodge falling neon bombs, collect coins, activate 7 power-ups, and survive escalating waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
